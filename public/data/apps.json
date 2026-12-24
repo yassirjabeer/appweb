@@ -135,5 +135,352 @@
         }
       }
     ]
+  },
+  {
+    "slug": "pdf-editor",
+    "status": "soon",
+    "name": {
+      "ar": "محرّر المستندات",
+      "en": "PDF Editor"
+    },
+    "description": {
+      "ar": "تطبيق متكامل واحترافي لإدارة ملفات PDF والتعامل مع المستندات بسهولة، بنحو 26 ميزة وأداة.",
+      "en": "A complete, professional app for managing PDF files and working with documents easily, with about 26 features and tools."
+    },
+    "about": {
+      "ar": [
+        "تطبيق متكامل واحترافي لإدارة ملفات PDF والتعامل مع المستندات بسهولة ومرونة. يجمع التطبيق ما يقارب 26 ميزة وأداة متنوعة تساعدك على تحرير ملفاتك وتنظيمها وتحسينها، من خلال واجهة بسيطة وتجربة استخدام عملية.",
+        "اجعل التعامل مع مستنداتك أكثر سهولة واحترافية مع PDF Editor."
+      ],
+      "en": [
+        "A complete, professional app for managing PDF files and working with documents with ease and flexibility. It brings together about 26 features and tools that help you edit, organize, and improve your files, through a simple interface and a practical user experience.",
+        "Make working with your documents easier and more professional with PDF Editor."
+      ]
+    },
+    "features": {
+      "ar": [
+        "قص وتعديل صفحات المستندات.",
+        "إضافة أرقام الصفحات.",
+        "إدراج العلامات المائية.",
+        "إضافة الأشكال والعناصر التوضيحية.",
+        "المسح الضوئي للمستندات.",
+        "مجموعة واسعة من الأدوات والخصائص الإضافية."
+      ],
+      "en": [
+        "Crop and edit document pages.",
+        "Add page numbers.",
+        "Insert watermarks.",
+        "Add shapes and illustrative elements.",
+        "Scan documents.",
+        "A wide range of additional tools and options."
+      ]
+    },
+    "info": [
+      {
+        "label": {
+          "ar": "المنصات",
+          "en": "Platforms"
+        },
+        "value": {
+          "ar": "Windows وAndroid",
+          "en": "Windows and Android"
+        }
+      },
+      {
+        "label": {
+          "ar": "الإصدارات",
+          "en": "Editions"
+        },
+        "value": {
+          "ar": "نسخة مجانية ونسخة مدفوعة",
+          "en": "A free edition and a paid edition"
+        }
+      }
+    ],
+    "category": "tools",
+    "icon": "assets/apps/pdf-editor/icon.png",
+    "version": "0.0.0",
+    "releaseDate": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "featured": false,
+    "published": true,
+    "size": "",
+    "requirements": {
+      "ar": [],
+      "en": []
+    },
+    "platforms": {
+      "android": {
+        "enabled": false,
+        "downloadUrl": "",
+        "fileSize": ""
+      },
+      "windows": {
+        "enabled": false,
+        "downloadUrl": "",
+        "fileSize": ""
+      },
+      "web": {
+        "enabled": false,
+        "url": ""
+      }
+    },
+    "changelog": []
+  },
+  {
+    "slug": "waraq",
+    "status": "soon",
+    "name": {
+      "ar": "ورق",
+      "en": "Waraq"
+    },
+    "description": {
+      "ar": "اكتب ملخصاتك بأسلوب عصري: تطبيق لإنشاء الملخصات والملازم الدراسية بأسلوب تقني بسيط وعملي.",
+      "en": "Write your summaries in a modern way: an app for creating study summaries and handouts in a simple, practical, tech-friendly style."
+    },
+    "about": {
+      "ar": [
+        "تطبيق مصمم خصيصاً لإنشاء الملخصات والملازم الدراسية بأسلوب تقني بسيط وعملي. يوفر بيئة كتابة مريحة ومجموعة من الإضافات والأدوات المميزة التي تساعدك على تنظيم أفكارك وتنسيق محتواك وإنتاج مستندات احترافية بكل سهولة.",
+        "سواء كنت طالباً أو معلماً أو مهتماً بإعداد المحتوى التعليمي، يمنحك تطبيق ورق الأدوات التي تحتاجها لتحويل أفكارك إلى ملخصات وملازم منظمة وأنيقة.",
+        "مع ورق، أصبحت كتابة الملخصات والملازم تجربة أكثر سهولة وإبداعاً."
+      ],
+      "en": [
+        "An app designed specifically for creating study summaries and handouts in a simple, practical, tech-friendly style. It offers a comfortable writing environment and a set of distinctive add-ons and tools that help you organize your ideas, format your content, and produce professional documents with ease.",
+        "Whether you are a student, a teacher, or someone who prepares educational content, Waraq gives you the tools you need to turn your ideas into organized, elegant summaries and handouts.",
+        "With Waraq, writing summaries and handouts has become easier and more creative."
+      ]
+    },
+    "features": {
+      "ar": [
+        "واجهة استخدام بسيطة وسهلة.",
+        "أدوات مميزة لكتابة وتنسيق المحتوى.",
+        "إمكانيات متعددة لتنظيم الملخصات والملازم.",
+        "تجربة استخدام مناسبة لمختلف الفئات.",
+        "نتائج نهائية أنيقة ومنظمة."
+      ],
+      "en": [
+        "A simple, easy-to-use interface.",
+        "Distinctive tools for writing and formatting content.",
+        "Multiple options for organizing summaries and handouts.",
+        "A user experience that suits different audiences.",
+        "Elegant, well-organized final results."
+      ]
+    },
+    "info": [
+      {
+        "label": {
+          "ar": "المنصات",
+          "en": "Platforms"
+        },
+        "value": {
+          "ar": "Windows وAndroid",
+          "en": "Windows and Android"
+        }
+      },
+      {
+        "label": {
+          "ar": "الإصدارات",
+          "en": "Editions"
+        },
+        "value": {
+          "ar": "نسخة مجانية ونسخة مدفوعة",
+          "en": "A free edition and a paid edition"
+        }
+      }
+    ],
+    "category": "education",
+    "icon": "assets/apps/waraq/icon.png",
+    "version": "0.0.0",
+    "releaseDate": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "featured": false,
+    "published": true,
+    "size": "",
+    "requirements": {
+      "ar": [],
+      "en": []
+    },
+    "platforms": {
+      "android": {
+        "enabled": false,
+        "downloadUrl": "",
+        "fileSize": ""
+      },
+      "windows": {
+        "enabled": false,
+        "downloadUrl": "",
+        "fileSize": ""
+      },
+      "web": {
+        "enabled": false,
+        "url": ""
+      }
+    },
+    "changelog": []
+  },
+  {
+    "slug": "midad",
+    "status": "soon",
+    "name": {
+      "ar": "مِداد",
+      "en": "MIDAD"
+    },
+    "description": {
+      "ar": "إدارة المكتبات ومراكز الطباعة: نظام احترافي متكامل لتنظيم سير العمل وإدارة العمليات اليومية من مكان واحد.",
+      "en": "Library and print-center management: a complete professional system for organizing workflow and managing daily operations from one place."
+    },
+    "about": {
+      "ar": [
+        "نظام احترافي متكامل لإدارة أعمال المكتبات ومراكز الطباعة والاستنساخ، صُمم لتنظيم سير العمل وتسهيل إدارة العمليات اليومية من مكان واحد.",
+        "يمنحك مِداد تحكماً أكبر في أعمال مكتبتك، بدءاً من استقبال ملفات الزبائن وتنظيم الطلبات، وصولاً إلى إدارة المخزون ومتابعة الأجهزة والطابعات، مع أدوات ذكية تساعدك على رفع كفاءة العمل وتوفير الوقت والجهد.",
+        "مِداد ليس مجرد برنامج لإدارة المكتبة، بل بيئة عمل متكاملة تساعدك على الانتقال بمكتبتك إلى مستوى أكثر تنظيماً واحترافية."
+      ],
+      "en": [
+        "A complete professional system for managing libraries and print and copy centers, designed to organize workflow and make daily operations easier to manage from one place.",
+        "MIDAD gives you greater control over your library, from receiving customer files and organizing orders to managing inventory and monitoring devices and printers, with smart tools that help you work more efficiently and save time and effort.",
+        "MIDAD is not just software for managing a library. It is a complete work environment that helps you take your library to a more organized and professional level."
+      ]
+    },
+    "features": {
+      "ar": [
+        "إدارة واستقبال ملفات الزبائن وتنظيم الطلبات.",
+        "إدارة المخزون والمواد والمستلزمات.",
+        "تنبيهات وإشعارات مخصصة للتعامل مع الطابعات والأجهزة.",
+        "متابعة وتنظيم أعمال المكتبة من واجهة موحدة.",
+        "بوابة خاصة بالزبائن تتيح لهم الاتصال بالإنترنت وإرسال ملفاتهم بسهولة.",
+        "أدوات تساعد على تحسين سرعة العمل وتنظيم المهام اليومية."
+      ],
+      "en": [
+        "Manage and receive customer files and organize orders.",
+        "Manage inventory, materials, and supplies.",
+        "Dedicated alerts and notifications for handling printers and devices.",
+        "Follow and organize library work from a single interface.",
+        "A customer portal that lets customers connect online and send their files easily.",
+        "Tools that help speed up work and organize daily tasks."
+      ]
+    },
+    "info": [
+      {
+        "label": {
+          "ar": "الفئة المستهدفة",
+          "en": "Target audience"
+        },
+        "value": {
+          "ar": "أصحاب المكتبات ومراكز الطباعة والاستنساخ",
+          "en": "Owners of libraries and print and copy centers"
+        }
+      }
+    ],
+    "category": "productivity",
+    "icon": "assets/apps/midad/icon.png",
+    "version": "0.0.0",
+    "releaseDate": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "featured": false,
+    "published": true,
+    "size": "",
+    "requirements": {
+      "ar": [],
+      "en": []
+    },
+    "platforms": {
+      "android": {
+        "enabled": false,
+        "downloadUrl": "",
+        "fileSize": ""
+      },
+      "windows": {
+        "enabled": false,
+        "downloadUrl": "",
+        "fileSize": ""
+      },
+      "web": {
+        "enabled": false,
+        "url": ""
+      }
+    },
+    "changelog": []
+  },
+  {
+    "slug": "ramadan-imsakiya-studio",
+    "status": "soon",
+    "name": {
+      "ar": "استوديو الإمساكيات الاحترافي",
+      "en": "Ramadan Imsakiya Studio"
+    },
+    "description": {
+      "ar": "أداة متخصصة لإنشاء وتصميم الإمساكيات الرمضانية بطريقة سهلة واحترافية وجودة إخراج عالية.",
+      "en": "A specialized tool for creating and designing Ramadan imsakiyas in an easy, professional way with high output quality."
+    },
+    "about": {
+      "ar": [
+        "أداة متخصصة لإنشاء وتصميم الإمساكيات الرمضانية بطريقة سهلة واحترافية، تتيح لك إعداد إمساكيات مميزة بتنسيقات أنيقة وجودة إخراج عالية، دون الحاجة إلى برامج تصميم معقدة.",
+        "يوفر التطبيق بيئة عمل بسيطة تساعدك على إنشاء الإمساكيات وتجهيزها للنشر أو الطباعة، مع إمكانية تصدير التصميم النهائي بجودة عالية.",
+        "حوّل إمساكيتك من مجرد جدول للمواقيت إلى تصميم أنيق وجاهز للمشاركة والطباعة."
+      ],
+      "en": [
+        "A specialized tool for creating and designing Ramadan imsakiyas in an easy, professional way. It lets you prepare distinctive imsakiyas with elegant layouts and high output quality, without needing complicated design software.",
+        "The app provides a simple work environment that helps you create imsakiyas and get them ready for publishing or printing, with the option to export the final design in high quality.",
+        "Turn your imsakiya from a simple prayer-times table into an elegant design that is ready to share and print."
+      ]
+    },
+    "features": {
+      "ar": [
+        "إنشاء وتصميم الإمساكيات الرمضانية بسهولة.",
+        "أدوات لتنسيق وترتيب محتوى الإمساكية.",
+        "إمكانية تصدير التصميم بصيغة صورة.",
+        "إمكانية تصدير الإمساكية بصيغة PDF.",
+        "جودة تصدير عالية مناسبة للنشر والطباعة."
+      ],
+      "en": [
+        "Create and design Ramadan imsakiyas easily.",
+        "Tools for formatting and arranging imsakiya content.",
+        "Export the design as an image.",
+        "Export the imsakiya as a PDF.",
+        "High export quality suitable for publishing and printing."
+      ]
+    },
+    "info": [
+      {
+        "label": {
+          "ar": "الفئة المستهدفة",
+          "en": "Target audience"
+        },
+        "value": {
+          "ar": "المصممون والمطابع والمكتبات وكل من يرغب في إعداد إمساكيات رمضانية احترافية",
+          "en": "Designers, print shops, libraries, and anyone who wants to prepare professional Ramadan imsakiyas"
+        }
+      }
+    ],
+    "category": "design",
+    "icon": "assets/apps/ramadan-imsakiya-studio/icon.png",
+    "version": "0.0.0",
+    "releaseDate": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "featured": false,
+    "published": true,
+    "size": "",
+    "requirements": {
+      "ar": [],
+      "en": []
+    },
+    "platforms": {
+      "android": {
+        "enabled": false,
+        "downloadUrl": "",
+        "fileSize": ""
+      },
+      "windows": {
+        "enabled": false,
+        "downloadUrl": "",
+        "fileSize": ""
+      },
+      "web": {
+        "enabled": false,
+        "url": ""
+      }
+    },
+    "changelog": []
   }
+
 ]
