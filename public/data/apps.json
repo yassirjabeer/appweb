@@ -102,10 +102,10 @@
     },
     "platforms": {
       "android": {
-        "enabled": false,
-        "downloadUrl": "",
-        "fileSize": ""
-      },
+  "enabled": true,
+  "downloadUrl": "رابط الـ APK",
+  "fileSize": "XX MB"
+},
       "windows": {
         "enabled": true,
         "downloadUrl": "https://github.com/yassirjabeer/appweb/releases/download/sean3.0.0/Seen.Setup.3.0.0.exe",
