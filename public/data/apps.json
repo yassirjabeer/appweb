@@ -86,12 +86,12 @@
     "buyUrl": "https://wa.me/4assir?s=t",
     "icon": "assets/apps/sen-paid/icon.png",
     "category": "productivity",
-    "version": "1.2.0",
+    "version": "3.0.0",
     "releaseDate": "2026-12-04",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-24",
     "featured": false,
     "published": true,
-    "size": "124.8 MB",
+    "size": "119 MB",
     "requirements": {
       "ar": [
         "Windows 10 أو أحدث"
@@ -108,15 +108,23 @@
       },
       "windows": {
         "enabled": true,
-        "downloadUrl": "https://github.com/yassirjabeer/appweb/releases/download/SeenSetup_pro1.2.0/Seen.Setup.1.2.0.exe",
-        "fileSize": "124.8 MB"
+        "downloadUrl": "https://github.com/yassirjabeer/appweb/releases/download/sean3.0.0/Seen.Setup.3.0.0.exe",
+        "fileSize": "119 MB"
       },
       "web": {
         "enabled": false,
         "url": ""
       }
     },
-    "changelog": [
+    "changelog": [{
+  "version": "3.0.0",
+  "date": "2026-12-24",
+  "type": "feature",
+  "notes": {
+    "ar": "إصلاح أخطاء مثل التحكم بالصورة والجداول وباقي الإضافات المدرجة. تحسينات في الواجهة الأساسية وواجهة إعداد الورقة وواجهة الأسئلة. إصلاح بعض المشاكل. إضافات مفيدة ومطلوبة ضمن قائمة إعدادات الورقة.",
+    "en": "Bug fixes, including image handling, tables, and the other built-in add-ons. Improvements to the main interface, the paper setup screen, and the questions screen. Other fixes. Useful, much-requested additions in the paper settings menu."
+  }
+},
       {
         "version": "1.2.0",
         "date": "2026-12-04",
