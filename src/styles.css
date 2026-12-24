@@ -111,3 +111,5 @@ html[dir=rtl] .progress{transform-origin:right}
 .bn-dot::before{content:"";width:10px;height:10px;border-radius:999px;background:var(--tx2);opacity:.45;transition:width var(--dur),opacity var(--dur)}
 .bn-dot[aria-current="true"]::before{width:26px;background:var(--btn1);opacity:1}
 @media(max-width:760px){.bn-stage{aspect-ratio:16/9;border-radius:16px}}
+
+.feat-list{margin:0;padding-inline-start:22px;display:grid;gap:6px}
