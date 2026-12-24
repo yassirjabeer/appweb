@@ -5,6 +5,7 @@ import Banners from "./Banners.jsx";
 import { useApp, Icon, PlatTags, Downloads, Buy, AppCard, platsOf } from "./lib.jsx";
 
 const published = (d) => d.apps.filter((a) => a.published);
+const soonLast = (list) => [...list.filter((a) => a.status !== "soon"), ...list.filter((a) => a.status === "soon")];
 const byDate = (list, k) => [...list].sort((a, b) => b[k].localeCompare(a[k]));
 
 export function Social({ labels }) {
@@ -54,7 +55,7 @@ export function Home() {
         <div className="count">{ps.length} {t("published")}</div>
       </div>
       <section><h2>{t("cats")}</h2><div className="chips">{data.categories.map((c) => <Link key={c.id} className="chip" to={`/apps?cat=${c.id}`}>{L(c)}</Link>)}</div></section>
-      <section><h2>{t("latest")}</h2><div className="grid">{byDate(ps, "releaseDate").slice(0, 3).map((a) => <AppCard key={a.slug} app={a} />)}</div></section>
+      <section><h2>{t("latest")}</h2><div className="grid">{byDate(ps.filter((a) => a.status !== "soon"), "releaseDate").slice(0, 3).map((a) => <AppCard key={a.slug} app={a} />)}</div></section>
       {f && (
         <section><h2>{t("feat")}</h2>
           <div className="glass feat"><Icon app={f} />
@@ -62,7 +63,7 @@ export function Home() {
               <div className="chips" style={{ marginBottom: 14 }}><span className="tag">v{f.version}</span><span className="tag">{catName(f.category)}</span><PlatTags app={f} /></div>
               <div className="chips"><Link className="btn g" to={`/app/${f.slug}`}>{t("details")}</Link><Downloads app={f} /></div></div></div></section>
       )}
-      <section><h2>{t("allApps")}</h2><div className="grid">{byDate(ps, "updatedAt").map((a) => <AppCard key={a.slug} app={a} />)}</div></section>
+      <section><h2>{t("allApps")}</h2><div className="grid">{soonLast(byDate(ps, "updatedAt")).map((a) => <AppCard key={a.slug} app={a} />)}</div></section>
       <section><AboutBox home /></section>
     </>
   );
@@ -86,7 +87,7 @@ export function Apps() {
       <div className="chips" style={{ marginBottom: 10 }}><span className="muted">{t("sys")}:</span><Chip on={plat} set={setPlat} v="all">{t("all")}</Chip>{["android", "windows", "web"].map((p) => <Chip key={p} on={plat} set={setPlat} v={p}>{p[0].toUpperCase() + p.slice(1)}</Chip>)}</div>
       <div className="chips" style={{ marginBottom: 20 }}><span className="muted">{t("sort")}:</span><Chip on={sort} set={setSort} v="new">{t("s_new")}</Chip><Chip on={sort} set={setSort} v="upd">{t("s_upd")}</Chip><Chip on={sort} set={setSort} v="az">{t("s_az")}</Chip>
         <button className="chip" onClick={reset}>{t("clear")}</button></div>
-      {r.length ? <div className="grid">{r.map((a) => <AppCard key={a.slug} app={a} />)}</div> : <div className="glass empty">{t("none")}<br /><button className="btn" style={{ marginTop: 12 }} onClick={reset}>{t("clear")}</button></div>}
+      {r.length ? <div className="grid">{soonLast(r).map((a) => <AppCard key={a.slug} app={a} />)}</div> : <div className="glass empty">{t("none")}<br /><button className="btn" style={{ marginTop: 12 }} onClick={reset}>{t("clear")}</button></div>}
     </section>
   );
 }
@@ -96,21 +97,22 @@ export function Detail() {
   const a = published(data).find((x) => x.slug === slug);
   if (!a) return <NotFound />;
   const reqs = (a.requirements?.[lang] || a.requirements?.ar || []);
+  const soon = a.status === "soon";
   return (
     <section>
       <Link className="muted" to="/apps">{lang === "ar" ? "→" : "←"} {t("back")}</Link>
       <div className="glass feat" style={{ marginTop: 12 }}><Icon app={a} />
         <div><h1 style={{ fontSize: 34, margin: 0 }}>{L(a.name)}</h1>
-          <div className="chips" style={{ margin: "8px 0" }}>{a.demo && <span className="tag demo">{t("demo")}</span>}<span className="tag">{catName(a.category)}</span></div>
-          <p className="muted">{L(a.description)}</p>{a.notice && <div className="notice" style={{ margin: "10px 0 14px" }}>{L(a.notice)}</div>}<div className="chips"><Downloads app={a} /><Buy app={a} /></div>
+          <div className="chips" style={{ margin: "8px 0" }}>{a.demo && <span className="tag demo">{t("demo")}</span>}<span className="tag">{catName(a.category)}</span>{soon && <span className="tag paid">{t("soonTag")}</span>}</div>
+          <p className="muted">{L(a.description)}</p>{soon && <div className="notice" style={{ margin: "10px 0 14px" }}><b>{t("soonTag")}: </b>{a.notice ? L(a.notice) : t("soonDetail")}</div>}{!soon && a.notice && <div className="notice" style={{ margin: "10px 0 14px" }}>{L(a.notice)}</div>}<div className="chips"><Downloads app={a} /><Buy app={a} /></div>
           {platsOf(a).filter((p) => a.platforms[p].note).map((p) => <div key={p} className="notice" style={{ margin: "14px 0 0" }}>{a.platforms[p].label && <b>{L(a.platforms[p].label)}: </b>}{L(a.platforms[p].note)}</div>)}</div></div>
       <div className="grid" style={{ marginTop: 16 }}>
-        <div className="glass card"><h3>{t("ver")}</h3><p>v{a.version} · {fmt(a.releaseDate)}<br />{t("upd")}: {fmt(a.updatedAt)}{a.size && <><br />{t("size")}: {a.size}</>}</p></div>
-        <div className="glass card"><h3>{t("plat")}</h3><div className="chips"><PlatTags app={a} /></div></div>
-        <div className="glass card"><h3>{t("req")}</h3><p>{reqs.map((r, i) => <span key={i}>{r}<br /></span>)}</p></div>
+        {!soon && <div className="glass card"><h3>{t("ver")}</h3><p>v{a.version} · {fmt(a.releaseDate)}<br />{t("upd")}: {fmt(a.updatedAt)}{a.size && <><br />{t("size")}: {a.size}</>}</p></div>}
+        {!soon && <div className="glass card"><h3>{t("plat")}</h3><div className="chips"><PlatTags app={a} /></div></div>}
+        {reqs.length > 0 && <div className="glass card"><h3>{t("req")}</h3><p>{reqs.map((r, i) => <span key={i}>{r}<br /></span>)}</p></div>}
       </div>
-      <h2 style={{ marginTop: 32 }}>{t("log")}</h2>
-      <div className="tl">{a.changelog.map((c, i) => <div key={i} className="glass"><b>v{c.version}</b> <span className="tag">{t("type")[c.type] || c.type}</span> <span className="muted">{fmt(c.date)}</span><div>{L(c.notes)}</div></div>)}</div>
+      {!soon && <><h2 style={{ marginTop: 32 }}>{t("log")}</h2>
+      <div className="tl">{a.changelog.map((c, i) => <div key={i} className="glass"><b>v{c.version}</b> <span className="tag">{t("type")[c.type] || c.type}</span> <span className="muted">{fmt(c.date)}</span><div>{L(c.notes)}</div></div>)}</div></>}
     </section>
   );
 }
