@@ -113,3 +113,12 @@ html[dir=rtl] .progress{transform-origin:right}
 @media(max-width:760px){.bn-stage{aspect-ratio:16/9;border-radius:16px}}
 
 .feat-list{margin:0;padding-inline-start:22px;display:grid;gap:6px}
+
+/* price, highlight, gallery */
+.price{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:8px 0}
+.price-old{color:var(--tx2)}
+.price-now{font-size:20px;color:var(--p-tx)}
+.hl-line{display:block;font-size:15px;line-height:1.5}
+.highlight{margin-top:16px;padding:18px 22px;border-radius:16px;font-size:clamp(20px,3.2vw,28px);font-weight:700;text-align:center;border:1px solid var(--bd);background:linear-gradient(135deg,color-mix(in srgb,var(--btn1) 16%,transparent),color-mix(in srgb,var(--btn2) 16%,transparent))}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.gallery .bn-stage{aspect-ratio:1907/1017}

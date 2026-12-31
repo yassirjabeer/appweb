@@ -2,7 +2,8 @@ import { useState } from "react";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { LOGO } from "./logo.js";
 import Banners from "./Banners.jsx";
-import { useApp, Icon, PlatTags, Downloads, Buy, AppCard, platsOf } from "./lib.jsx";
+import { useApp, Icon, PlatTags, Downloads, Buy, AppCard, Price, platsOf } from "./lib.jsx";
+import Gallery from "./Gallery.jsx";
 
 const published = (d) => d.apps.filter((a) => a.published);
 const soonLast = (list) => [...list.filter((a) => a.status !== "soon"), ...list.filter((a) => a.status === "soon")];
@@ -104,8 +105,10 @@ export function Detail() {
       <div className="glass feat" style={{ marginTop: 12 }}><Icon app={a} />
         <div><h1 style={{ fontSize: 34, margin: 0 }}>{L(a.name)}</h1>
           <div className="chips" style={{ margin: "8px 0" }}>{a.demo && <span className="tag demo">{t("demo")}</span>}<span className="tag">{catName(a.category)}</span>{soon && <span className="tag paid">{t("soonTag")}</span>}</div>
-          <p className="muted">{L(a.description)}</p>{soon && <div className="notice" style={{ margin: "10px 0 14px" }}><b>{t("soonTag")}: </b>{a.notice ? L(a.notice) : t("soonDetail")}</div>}{!soon && a.notice && <div className="notice" style={{ margin: "10px 0 14px" }}>{L(a.notice)}</div>}<div className="chips"><Downloads app={a} /><Buy app={a} /></div>
+          <p className="muted">{L(a.description)}</p><Price app={a} />{soon && <div className="notice" style={{ margin: "10px 0 14px" }}><b>{t("soonTag")}: </b>{a.notice ? L(a.notice) : t("soonDetail")}</div>}{!soon && a.notice && <div className="notice" style={{ margin: "10px 0 14px" }}>{L(a.notice)}</div>}<div className="chips"><Downloads app={a} /><Buy app={a} /></div>
           {platsOf(a).filter((p) => a.platforms[p].note).map((p) => <div key={p} className="notice" style={{ margin: "14px 0 0" }}>{a.platforms[p].label && <b>{L(a.platforms[p].label)}: </b>}{L(a.platforms[p].note)}</div>)}</div></div>
+      {a.highlight && <div className="highlight">{L(a.highlight)}</div>}
+      {a.screenshots && <Gallery shots={a.screenshots} />}
       {(a.about?.[lang] || a.about?.ar) && <div className="glass" style={{ padding: 24, marginTop: 16 }}>{(a.about[lang] || a.about.ar).map((x, i) => <p key={i} style={{ margin: "0 0 10px" }}>{x}</p>)}</div>}
       {(a.features?.[lang] || a.features?.ar) && <div className="glass" style={{ padding: 24, marginTop: 16 }}><h2 style={{ margin: "0 0 10px", fontSize: 20 }}>{t("featuresTitle")}</h2><ul className="feat-list">{(a.features[lang] || a.features.ar).map((x, i) => <li key={i}>{x}</li>)}</ul></div>}
       <div className="grid" style={{ marginTop: 16 }}>
