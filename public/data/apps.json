@@ -137,96 +137,190 @@
     ]
   },
   {
-    "slug": "pdf-editor",
-    "status": "soon",
-    "name": {
-      "ar": "محرّر المستندات",
-      "en": "PDF Editor"
-    },
-    "description": {
-      "ar": "تطبيق متكامل واحترافي لإدارة ملفات PDF والتعامل مع المستندات بسهولة، بنحو 26 ميزة وأداة.",
-      "en": "A complete, professional app for managing PDF files and working with documents easily, with about 26 features and tools."
-    },
-    "about": {
-      "ar": [
-        "تطبيق متكامل واحترافي لإدارة ملفات PDF والتعامل مع المستندات بسهولة ومرونة. يجمع التطبيق ما يقارب 26 ميزة وأداة متنوعة تساعدك على تحرير ملفاتك وتنظيمها وتحسينها، من خلال واجهة بسيطة وتجربة استخدام عملية.",
-        "اجعل التعامل مع مستنداتك أكثر سهولة واحترافية مع PDF Editor."
-      ],
-      "en": [
-        "A complete, professional app for managing PDF files and working with documents with ease and flexibility. It brings together about 26 features and tools that help you edit, organize, and improve your files, through a simple interface and a practical user experience.",
-        "Make working with your documents easier and more professional with PDF Editor."
-      ]
-    },
-    "features": {
-      "ar": [
-        "قص وتعديل صفحات المستندات.",
-        "إضافة أرقام الصفحات.",
-        "إدراج العلامات المائية.",
-        "إضافة الأشكال والعناصر التوضيحية.",
-        "المسح الضوئي للمستندات.",
-        "مجموعة واسعة من الأدوات والخصائص الإضافية."
-      ],
-      "en": [
-        "Crop and edit document pages.",
-        "Add page numbers.",
-        "Insert watermarks.",
-        "Add shapes and illustrative elements.",
-        "Scan documents.",
-        "A wide range of additional tools and options."
-      ]
-    },
-    "info": [
-      {
-        "label": {
-          "ar": "المنصات",
-          "en": "Platforms"
-        },
-        "value": {
-          "ar": "Windows وAndroid",
-          "en": "Windows and Android"
-        }
-      },
-      {
-        "label": {
-          "ar": "الإصدارات",
-          "en": "Editions"
-        },
-        "value": {
-          "ar": "نسخة مجانية ونسخة مدفوعة",
-          "en": "A free edition and a paid edition"
-        }
-      }
-    ],
-    "category": "tools",
-    "icon": "assets/apps/pdf-editor/icon.png",
-    "version": "0.0.0",
-    "releaseDate": "2026-12-24",
-    "updatedAt": "2026-12-24",
-    "featured": false,
-    "published": true,
-    "size": "",
-    "requirements": {
-      "ar": [],
-      "en": []
-    },
-    "platforms": {
-      "android": {
-        "enabled": false,
-        "downloadUrl": "",
-        "fileSize": ""
-      },
-      "windows": {
-        "enabled": false,
-        "downloadUrl": "",
-        "fileSize": ""
-      },
-      "web": {
-        "enabled": false,
-        "url": ""
-      }
-    },
-    "changelog": []
+  "slug": "pdf-editor",
+  "name": {
+    "ar": "محرّر المستندات (PDF Editor)",
+    "en": "PDF Editor"
   },
+  "highlight": {
+    "ar": "26 ميزة لإدارة المستندات في تطبيق واحد",
+    "en": "26 features for managing documents in one app"
+  },
+  "description": {
+    "ar": "تطبيق متكامل لإدارة ملفات PDF وتحريرها وتحويلها وتجهيزها للطباعة والمسح الضوئي، يعمل على جهازك دون رفع ملفاتك إلى الإنترنت.",
+    "en": "A complete app for managing, editing, and converting PDF files and preparing them for printing and scanning. It works on your computer without uploading your files to the internet."
+  },
+  "notice": {
+    "ar": "بعد التحميل تحصل على تجربة مجانية لمدة نصف ساعة، وبعدها يتطلب التطبيق التفعيل عبر واتساب.",
+    "en": "After download you get a 30-minute free trial, then the app requires activation through WhatsApp."
+  },
+  "badge": {
+    "ar": "مدفوع",
+    "en": "Paid"
+  },
+  "buyUrl": "https://wa.me/4assir?s=t",
+  "price": {
+    "amount": 20000,
+    "offer": 15000,
+    "currency": {
+      "ar": "دينار عراقي",
+      "en": "IQD"
+    },
+    "offerLabel": {
+      "ar": "عرض لفترة محدودة",
+      "en": "Limited-time offer"
+    }
+  },
+  "icon": "assets/apps/pdf-editor/icon.png",
+  "category": "tools",
+  "version": "1.3.1",
+  "releaseDate": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "featured": false,
+  "published": true,
+  "size": "135 MB",
+  "screenshots": [
+    {
+      "src": "assets/apps/pdf-editor/shots/1.jpg",
+      "alt": {
+        "ar": "الشاشة الرئيسية لتطبيق PDF Editor",
+        "en": "PDF Editor home screen"
+      }
+    },
+    {
+      "src": "assets/apps/pdf-editor/shots/2.jpg",
+      "alt": {
+        "ar": "إدارة صفحات ملف PDF: تدوير وحذف وتكرار واستخراج الصفحات",
+        "en": "Managing PDF pages: rotate, delete, duplicate, and extract pages"
+      }
+    },
+    {
+      "src": "assets/apps/pdf-editor/shots/3.jpg",
+      "alt": {
+        "ar": "إضافة علامة مائية نصية إلى صفحات المستند مع معاينة قبل الحفظ",
+        "en": "Adding a text watermark to document pages with a preview before saving"
+      }
+    },
+    {
+      "src": "assets/apps/pdf-editor/shots/4.jpg",
+      "alt": {
+        "ar": "الطباعة الاحترافية وترتيب عدة صفحات في الورقة الواحدة",
+        "en": "Professional printing and arranging several pages on one sheet"
+      }
+    },
+    {
+      "src": "assets/apps/pdf-editor/shots/5.jpg",
+      "alt": {
+        "ar": "تعديل الصور الممسوحة ضوئياً: السطوع والتباين والتشبع والحدة",
+        "en": "Editing scanned images: brightness, contrast, saturation, and sharpness"
+      }
+    }
+  ],
+  "about": {
+    "ar": [
+      "تطبيق متكامل لإدارة ملفات PDF وتحريرها وتحويلها وتجهيزها للطباعة والمسح الضوئي. يجمع أهم الأدوات في مكان واحد بواجهة سهلة وعملية، تعمل على جهازك مباشرة دون رفع ملفاتك إلى الإنترنت، لتنجز أعمالك بسرعة وكفاءة.",
+      "صُمّم لتسهيل العمل اليومي لأصحاب المكتبات ومكاتب الطباعة والاستنساخ والتصوير، وهو مناسب أيضاً للمدرسين والطلاب وكل من يتعامل باستمرار مع المستندات والكتب والملازم الدراسية."
+    ],
+    "en": [
+      "A complete app for managing PDF files, editing them, converting them, and getting them ready for printing and scanning. It brings the most important tools together in one place with an easy, practical interface, and works directly on your computer without uploading your files to the internet, so you can get your work done quickly and efficiently.",
+      "It is designed to make daily work easier for owners of libraries and print, copy, and photography offices, and it also suits teachers, students, and anyone who constantly works with documents, books, and study handouts."
+    ]
+  },
+  "features": {
+    "ar": [
+      "قص وتعديل صفحات المستندات: تدوير وحذف وتكرار واستخراج الصفحات.",
+      "إضافة أرقام الصفحات.",
+      "إدراج العلامات المائية النصية.",
+      "الرسم والتعليقات وإضافة الأشكال والعناصر التوضيحية.",
+      "دمج وتقسيم ملفات PDF.",
+      "التحويل بين PDF وWord.",
+      "الطباعة الاحترافية: ترتيب أكثر من صفحة في الورقة الواحدة، والكتيّب، وطباعة الصفحات الفردية أو الزوجية، مع طابور للطباعة.",
+      "المسح الضوئي للمستندات وتعديل الصور الممسوحة (السطوع والتباين والتشبع والحدة وغيرها).",
+      "المعالجة الدفعية للملفات.",
+      "مجموعة واسعة من الأدوات والخصائص الإضافية."
+    ],
+    "en": [
+      "Crop and edit document pages: rotate, delete, duplicate, and extract pages.",
+      "Add page numbers.",
+      "Insert text watermarks.",
+      "Drawing and comments, plus adding shapes and illustrative elements.",
+      "Merge and split PDF files.",
+      "Convert between PDF and Word.",
+      "Professional printing: several pages on one sheet, booklets, printing odd or even pages only, with a print queue.",
+      "Document scanning and editing of scanned images (brightness, contrast, saturation, sharpness, and more).",
+      "Batch processing of files.",
+      "A wide range of additional tools and options."
+    ]
+  },
+  "info": [
+    {
+      "label": {
+        "ar": "المنصة",
+        "en": "Platform"
+      },
+      "value": {
+        "ar": "Windows",
+        "en": "Windows"
+      }
+    },
+    {
+      "label": {
+        "ar": "التجربة والتفعيل",
+        "en": "Trial and activation"
+      },
+      "value": {
+        "ar": "تجربة مجانية لمدة نصف ساعة، ثم التفعيل عبر واتساب",
+        "en": "A free 30-minute trial, then activation through WhatsApp"
+      }
+    },
+    {
+      "label": {
+        "ar": "الفئة المستهدفة",
+        "en": "Target audience"
+      },
+      "value": {
+        "ar": "أصحاب المكتبات ومكاتب الطباعة والاستنساخ والتصوير، والمدرسون والطلاب",
+        "en": "Owners of libraries and print, copy, and photography offices, plus teachers and students"
+      }
+    }
+  ],
+  "requirements": {
+    "ar": [
+      "Windows 10 أو أحدث"
+    ],
+    "en": [
+      "Windows 10 or later"
+    ]
+  },
+  "platforms": {
+    "android": {
+      "enabled": false,
+      "downloadUrl": "",
+      "fileSize": ""
+    },
+    "windows": {
+      "enabled": true,
+      "downloadUrl": "",
+      "fileSize": "135 MB"
+    },
+    "web": {
+      "enabled": false,
+      "url": ""
+    }
+  },
+  "changelog": [
+    {
+      "version": "1.3.1",
+      "date": "2026-12-29",
+      "type": "release",
+      "notes": {
+        "ar": "الإصدار الأول",
+        "en": "First release"
+      }
+    }
+  ]
+},
+
   {
     "slug": "waraq",
     "status": "soon",
