@@ -103,7 +103,7 @@
     "platforms": {
       "android": {
   "enabled": true,
-  "downloadUrl": "",
+  "downloadUrl": "https://github.com/yassirjabeer/appweb/releases/download/Seen-Paid-3.0.0.apk/seen-paid.apk",
   "fileSize": "8.6 MB"
 },
       "windows": {
