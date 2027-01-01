@@ -103,12 +103,12 @@
     "platforms": {
       "android": {
   "enabled": true,
-  "downloadUrl": "https://github.com/yassirjabeer/appweb/releases/download/Seenpaid3.01.wendois/Seen.Setup.3.0.1.exe",
+  "downloadUrl": "",
   "fileSize": "8.6 MB"
 },
       "windows": {
         "enabled": true,
-        "downloadUrl": "https://github.com/yassirjabeer/appweb/releases/download/sean3.0.0/Seen.Setup.3.0.0.exe",
+        "downloadUrl": "https://github.com/yassirjabeer/appweb/releases/download/Seenpaid3.01.wendois/Seen.Setup.3.0.1.exe",
         "fileSize": "119 MB"
       },
       "web": {
