@@ -86,9 +86,9 @@
     "buyUrl": "https://wa.me/4assir?s=t",
     "icon": "assets/apps/sen-paid/icon.png",
     "category": "productivity",
-    "version": "3.0.0",
+    "version": "3.0.1",
     "releaseDate": "2026-12-04",
-    "updatedAt": "2026-12-24",
+    "updatedAt": "2027-01-01",
     "featured": false,
     "published": true,
     "size": "119 MB",
@@ -103,7 +103,7 @@
     "platforms": {
       "android": {
   "enabled": true,
-  "downloadUrl": "https://github.com/yassirjabeer/appweb/releases/download/Seen-Paid-3.0.0.apk/seen-paid.apk",
+  "downloadUrl": "https://github.com/yassirjabeer/appweb/releases/download/Seenpaid3.01.wendois/Seen.Setup.3.0.1.exe",
   "fileSize": "8.6 MB"
 },
       "windows": {
